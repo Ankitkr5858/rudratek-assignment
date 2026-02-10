@@ -1,0 +1,40 @@
+{
+  "projects": [
+    {
+      "id": "17d8e780-32b7-4b2b-aa5d-2d0a560bf7d3",
+      "name": "Alpha",
+      "clientName": "Acme",
+      "status": "completed",
+      "startDate": "2026-02-01",
+      "endDate": "2026-02-10",
+      "description": "First",
+      "createdAt": "2026-02-10T17:35:32.641Z",
+      "updatedAt": "2026-02-10T17:35:47.868Z",
+      "deletedAt": "2026-02-10T17:35:47.868Z"
+    },
+    {
+      "id": "e934cd8c-b18b-4212-a6a1-0ec11b0d3006",
+      "name": "Test",
+      "clientName": "ankit",
+      "status": "active",
+      "startDate": "2026-02-11",
+      "endDate": "2026-02-21",
+      "description": "testing",
+      "createdAt": "2026-02-10T17:45:19.393Z",
+      "updatedAt": "2026-02-10T17:45:19.393Z",
+      "deletedAt": null
+    },
+    {
+      "id": "2b002cf1-8260-4373-be65-57b87b20d2e4",
+      "name": "ssff",
+      "clientName": "sfsf",
+      "status": "on_hold",
+      "startDate": "2026-02-18",
+      "endDate": "2026-02-28",
+      "description": "sff",
+      "createdAt": "2026-02-10T17:45:38.740Z",
+      "updatedAt": "2026-02-10T17:46:13.166Z",
+      "deletedAt": "2026-02-10T17:46:13.166Z"
+    }
+  ]
+}
